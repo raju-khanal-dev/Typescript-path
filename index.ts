@@ -82,3 +82,131 @@ let Update = userss.map((value) => {
 
 console.log(Update[0]);
 console.log(userss[0][0]);
+
+//object
+
+let User: {
+  readonly _id: number;
+  name: string;
+  email: string;
+  readonly password: string;
+} = {
+  _id: 1,
+  name: "raju khanal",
+  email: "rjau@gmail.com",
+  password: "rajujdndkadnd",
+};
+console.log(User);
+
+//interface
+
+interface User {
+  readonly _id: number;
+  name: string;
+  email: string;
+  password: string;
+}
+let user1: User = {
+  _id: 1,
+  name: "raju",
+  email: "raju@gmail.com",
+  password: "raju",
+};
+let user2: User = {
+  _id: 2,
+  name: "wit",
+  email: "wit@gmail.com",
+  password: "wit",
+};
+console.log(user1);
+console.log(user2);
+
+//enum-Enumeration is the typeScript feature that allows us to define the set of names
+//-constants...
+enum Status {
+  pending = "pending",
+  shipped = "shipped",
+  preparing = "preparing",
+  delivered = "delivered",
+}
+interface CUSTOMER {
+  readonly _id: number;
+  name: string;
+  email?: string;
+  readonly password?: string;
+  address: string;
+  order: string[];
+  status: Status;
+  displayOrder: () => string;
+}
+let userOrder: CUSTOMER = {
+  _id: 1,
+  name: "Raju",
+  address: "BharatPur SaptaGandaki chowk",
+  order: ["burger", "pizza"],
+  status: Status.pending,
+  displayOrder: () => {
+    return `${userOrder.name} ${userOrder.order} ${userOrder.status}`;
+  },
+};
+let orderCompleted: CUSTOMER = {
+  _id: 1,
+  name: "raju",
+  address: "BhratPur SaptaGandaki chowk",
+  order: ["burger", "pizza"],
+  status: Status.delivered,
+  displayOrder: () => {
+    return `${orderCompleted.name} ${orderCompleted.order} ${orderCompleted.status}`;
+  },
+};
+console.log(userOrder.displayOrder());
+console.log(orderCompleted.displayOrder());
+
+//numbered enum
+enum Role {
+  admin,
+  user = 100,
+  owner,
+}
+console.log(Role.admin);
+console.log(Role.user);
+console.log(Role.owner);
+
+//function
+const sum = (a: number, b: number): number => {
+  return a + b;
+};
+console.log(sum(100, 200));
+
+const getFullname = (name: { first_name: string; last_name: string }): void => {
+  console.log(name.first_name + name.last_name);
+};
+getFullname({
+  first_name: "raju",
+  last_name: "khanal",
+});
+
+//function using interface
+
+interface Userss {
+  first_name: string;
+  last_name: string;
+  age?: number;
+}
+
+const getUseer = (user: Userss): void => {
+  console.log(user.first_name, user.last_name);
+  if (user.age !== undefined) {
+    console.log(user.age);
+  }
+};
+
+getUseer({
+  first_name: "raju",
+  last_name: "khanal",
+});
+
+//* class
+//* type alias
+//* type literal
+//* union & intersection
