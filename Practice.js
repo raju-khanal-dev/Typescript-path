@@ -36,3 +36,14 @@ console.log(getFullname({
     fname: "raju",
     lname: "khanal",
 }));
+let userrrr1 = {
+    _id: 1,
+    name: "raju",
+    email: "raju@gmail.com",
+    password: "asndd",
+    display: function dis() {
+        return this.name;
+    },
+};
+let res = userrrr1.display();
+console.log(typeof res);

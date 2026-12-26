@@ -48,3 +48,22 @@ console.log(
     lname: "khanal",
   }),
 );
+
+interface Iusers {
+  _id: number;
+  name: string;
+  email: string;
+  password: string;
+  display: () => string;
+}
+let userrrr1: Iusers = {
+  _id: 1,
+  name: "raju",
+  email: "raju@gmail.com",
+  password: "asndd",
+  display: function dis() {
+    return this.name;
+  },
+};
+let res = userrrr1.display();
+console.log(typeof res); //return is string on type defination structure
