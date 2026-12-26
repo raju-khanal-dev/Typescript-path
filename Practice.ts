@@ -34,3 +34,17 @@ let noPassport = Multiple_User_Details.filter((userss) => {
 });
 console.log(hasPasssport);
 console.log(noPassport);
+
+interface Iuser {
+  fname: string;
+  lname: string;
+}
+const getFullname = (user: { fname: string; lname: string }): string => {
+  return `${user.fname} ${user.lname}`;
+};
+console.log(
+  getFullname({
+    fname: "raju",
+    lname: "khanal",
+  }),
+);
