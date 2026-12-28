@@ -205,4 +205,35 @@ let US = {
     },
 };
 console.log(US);
-//* class
+//*class
+class Parent {
+    name;
+    #email;
+    password;
+    constructor(name, email, password) {
+        this.name = name;
+        this.#email = email;
+        this.password = password;
+    }
+    changeEmail(email) {
+        this.#email = email;
+    }
+    getEmail() {
+        return this.#email;
+    }
+}
+class child extends Parent {
+    constructor(name, email, password) {
+        super(name, email, password);
+    }
+    getPassword() {
+        return this.password;
+    }
+}
+console.log("-----");
+const obj1 = new child("raau", "rjau@gmail.com", "iasd");
+console.log(obj1);
+console.log(obj1.getEmail());
+obj1.changeEmail("wit@gmail.com");
+console.log(obj1.getEmail());
+console.log(obj1.getPassword());

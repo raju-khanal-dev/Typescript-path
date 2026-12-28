@@ -303,3 +303,35 @@ let US: useR<{ city: string }> = {
 };
 console.log(US);
 //*class
+class Parent {
+  public name: string;
+  #email: string;
+  protected password: string;
+  constructor(name: string, email: string, password: string) {
+    this.name = name;
+    this.#email = email;
+    this.password = password;
+  }
+
+  changeEmail(email: string) {
+    this.#email = email;
+  }
+  getEmail(): string {
+    return this.#email;
+  }
+}
+class child extends Parent {
+  constructor(name: string, email: string, password: string) {
+    super(name, email, password);
+  }
+  getPassword(): string {
+    return this.password;
+  }
+}
+console.log("-----");
+const obj1 = new child("raau", "rjau@gmail.com", "iasd");
+console.log(obj1);
+console.log(obj1.getEmail());
+obj1.changeEmail("wit@gmail.com");
+console.log(obj1.getEmail());
+console.log(obj1.getPassword());
