@@ -160,3 +160,49 @@ getUseer({
     first_name: "raju",
     last_name: "khanal",
 });
+let arr = [1, 2, 23, 3, 344];
+console.log(arr);
+let ser1 = {
+    _id: 1,
+    name: "raju",
+    email: "raju@gmail.com",
+    password: "raju",
+};
+console.log(ser1);
+let add = (a, b) => {
+    return a + b;
+};
+console.log(add(100, 200));
+let detail = [
+    ["raju", "khanal"],
+    ["wit", "geeks"],
+];
+console.log(detail);
+let id = 1;
+id = "Raju";
+console.log(id);
+let registratio = {
+    name: "raju",
+    email: "raju@gmail.com",
+    password: "raju",
+    phone: 99999999,
+};
+console.log(registratio);
+let log = {
+    number: 987363873,
+    password: "raju",
+};
+console.log(log);
+let res = "success";
+res = "reject";
+res = "error";
+console.log(res);
+let US = {
+    name: "raju",
+    password: "rajku",
+    address: {
+        city: "DONTKNOW",
+    },
+};
+console.log(US);
+//* class

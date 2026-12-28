@@ -206,7 +206,100 @@ getUseer({
   last_name: "khanal",
 });
 
-//* class
-//* type alias
+//* type alias->(object + any)
+
+type arr = number[];
+
+let arr: arr = [1, 2, 23, 3, 344];
+console.log(arr);
+
+type user = {
+  _id: number;
+  name: string;
+  email: string;
+  password: string;
+};
+
+let ser1: user = {
+  _id: 1,
+  name: "raju",
+  email: "raju@gmail.com",
+  password: "raju",
+};
+console.log(ser1);
+
+type addTwoNumber = (aa: number, bb: number) => number;
+let add: addTwoNumber = (a, b) => {
+  return a + b;
+};
+console.log(add(100, 200));
+
+type Details = [string, string][];
+let detail: Details = [
+  ["raju", "khanal"],
+  ["wit", "geeks"],
+];
+console.log(detail);
+
+//* union (|) & intersection (&)
+type ID = number | string;
+let id: ID = 1;
+id = "Raju";
+console.log(id);
+
+type login = {
+  email: string;
+  password: string;
+};
+type registration = {
+  name: string;
+  phone?: number;
+} & login;
+
+let registratio: registration = {
+  name: "raju",
+  email: "raju@gmail.com",
+  password: "raju",
+  phone: 99999999,
+};
+console.log(registratio);
+
+type loginn = {
+  number: number;
+  password: string;
+};
+type login2 = {
+  email: string;
+  password: string;
+};
+type loggedMethod = loginn | login2;
+let log: loggedMethod = {
+  number: 987363873,
+  password: "raju",
+};
+console.log(log);
+
 //* type literal
-//* union & intersection
+type response = "success" | "reject" | "error";
+let res: response = "success";
+res = "reject";
+res = "error";
+console.log(res);
+
+//*generic type
+
+type useR<T> = {
+  name: string;
+  password: string;
+  address: T;
+};
+
+let US: useR<{ city: string }> = {
+  name: "raju",
+  password: "rajku",
+  address: {
+    city: "DONTKNOW",
+  },
+};
+console.log(US);
+//*class

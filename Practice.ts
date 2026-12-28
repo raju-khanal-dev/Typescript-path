@@ -39,7 +39,7 @@ interface Iuser {
   fname: string;
   lname: string;
 }
-const getFullname = (user: { fname: string; lname: string }): string => {
+const getFullname = (user: Iuser): string => {
   return `${user.fname} ${user.lname}`;
 };
 console.log(
@@ -67,3 +67,20 @@ let userrrr1: Iusers = {
 };
 let res = userrrr1.display();
 console.log(typeof res); //return is string on type defination structure
+
+//some ts Stuff
+//calculating the total
+const getTheTotal = (...total: number[]): number => {
+  return total.reduce((prev, current) => {
+    return prev + current;
+  }, 0);
+};
+console.log(getTheTotal(1, 2, 3, 4, 5, 6, 33));
+
+const TupleFunction = (tuple: [string, number, string][]): void => {
+  console.log(tuple);
+};
+TupleFunction([
+  ["raju", 1, "khanal"],
+  ["wit", 100, "geeks"],
+]);

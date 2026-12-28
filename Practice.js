@@ -46,4 +46,26 @@ let userrrr1 = {
     },
 };
 let res = userrrr1.display();
-console.log(typeof res);
+console.log(typeof res); //return is string on type defination structure
+//some ts Stuff
+//calculating the total
+const getTheTotal = (...total) => {
+    return total.reduce((prev, current) => {
+        return prev + current;
+    }, 0);
+};
+console.log(getTheTotal(1, 2, 3, 4, 5, 6, 33));
+const TupleFunction = (tuple) => {
+    console.log(tuple);
+};
+TupleFunction([
+    ["raju", 1, "khanal"],
+    ["wit", 100, "geeks"],
+]);
+const ArrayOfObject = (user) => {
+    console.log(user);
+};
+ArrayOfObject([
+    { first_name: "raju", l_name: "khanal" },
+    { first_name: "Wit", l_name: "Geeks" },
+]);
