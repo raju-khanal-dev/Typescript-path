@@ -62,10 +62,27 @@ TupleFunction([
     ["raju", 1, "khanal"],
     ["wit", 100, "geeks"],
 ]);
-const ArrayOfObject = (user) => {
-    console.log(user);
+const sum = function (a, b) {
+    return a + b;
 };
-ArrayOfObject([
-    { first_name: "raju", l_name: "khanal" },
-    { first_name: "Wit", l_name: "Geeks" },
-]);
+console.log(sum(100, 200));
+function sub(a, b) {
+    return {
+        a,
+        b,
+    };
+}
+console.log(sub(100, "2000"));
+const fullName = (fname, lname) => {
+    return fname + lname;
+};
+console.log(fullName("raju", "khanal"));
+const names = (n) => {
+    return n;
+};
+console.log(names(["raju", "khanal", "wit", "geeks"]));
+let creating = [
+    ["raju", "wit"],
+    ["khanal", "geeks"],
+];
+console.log(creating);

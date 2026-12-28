@@ -84,3 +84,41 @@ TupleFunction([
   ["raju", 1, "khanal"],
   ["wit", 100, "geeks"],
 ]);
+
+//some Of stuff on generic type of ts
+
+type SuMt<T> = (a: T, b: T) => T;
+
+const sum: SuMt<number> = function (a, b) {
+  return a + b;
+};
+console.log(sum(100, 200));
+
+function sub<T, U>(a: T, b: U) {
+  return {
+    a,
+    b,
+  };
+}
+console.log(sub<number, string>(100, "2000"));
+
+type Name<T> = (f_name: T, l_name: T) => T;
+const fullName: Name<string> = (fname, lname) => {
+  return fname + lname;
+};
+console.log(fullName("raju", "khanal"));
+
+type name<T> = (para: T[]) => T[];
+
+const names: name<string> = (n) => {
+  return n;
+};
+console.log(names(["raju", "khanal", "wit", "geeks"]));
+
+type tuplpe = [string, string][];
+let creating: tuplpe = [
+  ["raju", "wit"],
+  ["khanal", "geeks"],
+];
+
+console.log(creating);
